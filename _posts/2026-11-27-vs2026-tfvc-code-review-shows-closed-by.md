@@ -146,6 +146,8 @@ Clear the work item metadata cache of Visual Studio 2026 so that it is rebuilt f
 
 3. Start Visual Studio 2026 and open the review again. The page shows the normal status, and you can close it.
 
+I verified this in Visual Studio 2026 on an affected machine: after the cache was rebuilt, the review that showed `Closed by  ().` showed its normal status again and could be closed.
+
 Leave the `8.0` folder alone; it belongs to Visual Studio 2022, which is not affected.
 
 To find the GUID of a collection, look in the `LocationServiceData.config` files of the cache folders; each one contains the URL of its organization or collection.
