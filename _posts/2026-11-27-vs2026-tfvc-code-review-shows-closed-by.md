@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Visual Studio 2026: TFVC Code Review Shows \"Closed by ().\" and Cannot Be Completed"
-date: 2026-11-27 15:00:00 +0100
+date: 2026-11-27 13:00:00 +0100
 tags: [Visual Studio, TFVC, Azure DevOps, Code Review]
 description: "Why a TFVC code review in the Team Explorer of Visual Studio 2026 can show as closed while it is still open on the server, and how clearing a stale work item metadata cache fixes it."
 ---
